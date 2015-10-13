@@ -2,7 +2,7 @@
 
 ## Resources
 * [Introduction](http://www.turix.com.ar/tilo/)
-* [Quickstart](/mbostock/d3/wiki/Quickstart)
+* [Quickstart](/turixspot/tilo/wiki/Quickstart)
 * [One year free at Amazon](/turixspot/tilo/wiki/One-year-free-at-Amazon)
 
 ## Installing
