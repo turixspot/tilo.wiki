@@ -1,4 +1,8 @@
+# Tilo - time logging made easy
+
 **Tilo** is an open source time tracking solution for your company, project or personal use.
+
+![](https://github.com/turixspot/tilo/blob/master/src/main/wiki/tilo-timecard.png)
 
 ## Resources
 * [Introduction](http://www.turix.com.ar/tilo/)
